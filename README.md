@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="A%20%C2%B7%20%EB%A7%88%EC%8A%A4%EC%BD%94%ED%8A%B8%20%EB%A1%9C%EA%B3%A01x.png" alt="알리오Oil리오 team logo" width="260">
+  <img src="logo.png" alt="알리오Oil리오 team logo" width="260">
 </p>
 
 # 알리오Oil리오 · SAR Oil Spill Monitoring Dashboard
